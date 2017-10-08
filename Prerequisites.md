@@ -28,13 +28,11 @@ To integrate with GitHub, AWS CodePipeline uses OAuth tokens. Go to [GitHub's To
 
 # Create an EC2 Key Pair
 
-Access the list of key pairs by going to this [link](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#KeyPairs:sort=keyName).
-Select **Create Key Pair** and enter a *unique name* in the **Key Pair Name** field and select **Create**. Save the file onto your computer for future use. Select **Close**.
+1. Access the list of key pairs by going to this [link](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#KeyPairs:sort=keyName).
+1. Select **Create Key Pair** and enter a *unique name* in the **Key Pair Name** field and select **Create**. 1. Save the file onto your computer for future use. Select **Close**.
 
 # Install and Configure the AWS CLI
 
-Follow the [Installing the AWS Command Line Interface instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure your AWS CLI, using this command:
-
+1. Follow the [Installing the AWS Command Line Interface instructions](http://docs.aws.amazon.com/cli/latest/userguide/installing.html). Configure your AWS CLI, using this command:
 `aws configure`
-
-For more information, see [Configuring the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
+1. For more information, see [Configuring the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
